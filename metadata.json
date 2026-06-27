@@ -1,0 +1,6 @@
+{
+  "name": "EduSmart Congo",
+  "description": "An AI-powered School Management System (SaaS MVP) for primary and secondary schools in the Democratic Republic of Congo, featuring multi-role dashboards, automated fingerprint attendance simulation, parent notification channels, an AI teacher lesson-plan assistant, and comprehensive student analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

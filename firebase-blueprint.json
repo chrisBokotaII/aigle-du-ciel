@@ -1,0 +1,43 @@
+{
+  "collections": {
+    "users": {
+      "fields": {
+        "displayName": "string",
+        "email": "string",
+        "photoURL": "string",
+        "status": "string",
+        "online": "boolean",
+        "lastSeen": "timestamp"
+      }
+    },
+    "chats": {
+      "fields": {
+        "type": "string",
+        "participants": "array",
+        "lastMessage": "string",
+        "updatedAt": "timestamp"
+      }
+    },
+    "messages": {
+      "fields": {
+        "chatId": "string",
+        "senderId": "string",
+        "content": "string",
+        "type": "string",
+        "timestamp": "timestamp",
+        "readBy": "array"
+      }
+    },
+    "groups": {
+      "fields": {
+        "name": "string",
+        "photoURL": "string",
+        "description": "string",
+        "createdBy": "string",
+        "createdAt": "timestamp",
+        "members": "array",
+        "admins": "array"
+      }
+    }
+  }
+}
